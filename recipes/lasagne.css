@@ -1,0 +1,25 @@
+h1{
+    color: coral;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h3{font-size: 20px;
+    color: cadetblue;
+
+}
+
+button{font-size: medium;
+    color: darkslategrey;
+    background-color: lightsteelblue;
+
+}
+
+p{font-style: italic;
+
+}
+
+.food{border-radius: 10pt;
+    border: 5px solid;
+    border-color: #84D1F8;
+
+}
